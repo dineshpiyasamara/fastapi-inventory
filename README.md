@@ -59,7 +59,7 @@ Example request body:
 
 ```json
 {
-  "name": "Wireless Mouse",
+  "name": "Mouse",
   "price": 2550,
   "quantity": 10
 }
