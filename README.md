@@ -6,16 +6,13 @@ fastapi-inventory/
 ├── index.html           # HTML, CSS and JavaScript frontend
 ├── app/
 │   ├── __init__.py
-│   ├── database.py      # Database connection and session
-│   ├── models.py        # SQLAlchemy item table
+│   ├── data.py          # Sample Data
 │   ├── schemas.py       # Simple Pydantic request/response models
-│   ├── utils.py         # Database CRUD functions
+│   ├── utils.py         # CRUD functions
 │   └── routes.py        # FastAPI endpoints
 ├── requirements.txt
 └── README.md
 ```
-
-The project uses SQLite by default and SQLAlchemy keeps the database code reusable.
 
 ## Setup
 
@@ -42,8 +39,6 @@ Open:
 - Frontend: <http://127.0.0.1:8000>
 - FastAPI documentation: <http://127.0.0.1:8000/docs>
 
-The `inventory.db` file and `items` table are created automatically.
-
 ## Endpoints
 
 | Method | URL | Purpose |
@@ -63,18 +58,4 @@ Example request body:
   "price": 2550,
   "quantity": 10
 }
-```
-
-## Change the SQL database
-
-The default connection is:
-
-```text
-sqlite:///./inventory.db
-```
-
-You can set the `DATABASE_URL` environment variable for another SQL database. Install its driver as well. For example, PostgreSQL can use:
-
-```text
-postgresql+psycopg://user:password@localhost/inventory
 ```
