@@ -1,4 +1,4 @@
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel
 
 
 class ItemCreate(BaseModel):
@@ -9,5 +9,3 @@ class ItemCreate(BaseModel):
 
 class ItemResponse(ItemCreate):
     id: int
-
-    model_config = ConfigDict(from_attributes=True)
